@@ -1,0 +1,23 @@
+{
+  "name": "life-os-pwa",
+  "version": "1.0.0",
+  "description": "LiFE-OS Campus Sustainability Platform - PWA Mockup",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": ["sustainability", "campus", "pwa", "gamification"],
+  "author": "Marlion Technologies",
+  "license": "MIT",
+  "dependencies": {
+    "@vitejs/plugin-react": "^5.1.1",
+    "framer-motion": "^12.23.25",
+    "lucide-react": "^0.555.0",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1",
+    "react-router-dom": "^7.10.1",
+    "vite": "^7.2.6"
+  }
+}
